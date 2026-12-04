@@ -2054,7 +2054,16 @@ const CATALOG = [
       }
     ],
     "slug": "zlr-talonhawk",
-    "military": null,
+    "military": [
+      6,
+      11,
+      16,
+      21,
+      26,
+      31,
+      36,
+      41
+    ],
     "upcoming": false,
     "season": "Season 1",
     "completion": {
@@ -2073,7 +2082,8 @@ const CATALOG = [
     },
     "officialSource": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
     "verifiedDate": "2026-12-03",
-    "militaryIssue": "Military camos unlock by leveling this weapon. Exact individual milestones are not confirmed in the official guide.",
-    "sourceNote": "Official Special camo criteria take priority over older community counts: Peat requires 30 heavy melee finisher kills. Special unlock levels below are community-reported; the official weapon guide does not list them."
+    "sourceNote": "Official Special camo criteria take priority over older community counts: Peat requires 30 heavy melee finisher kills. Special unlock levels below are community-reported; the official weapon guide does not list them.",
+    "militarySource": "https://topfrobots.com/camo-tracker",
+    "militaryNote": "Talonhawk Military levels checked December 3, 2026 in TopFroBots’ expanded ZLR Talonhawk multiplayer checklist. These are community-reported milestones, not official or in-game verification; other trackers still leave this track unpublished."
   }
 ];
