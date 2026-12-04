@@ -1,4 +1,4 @@
-// Initial catalog: 2026-11-19. JAK 12 and ZLR Talonhawk Special criteria updated from official guides: 2026-12-03.
+// Initial catalog: 2026-11-19. Event Special criteria and .50 GS Military milestones updated: 2026-12-03.
 const CATALOG = [
   {
     "row": 5,
@@ -1632,7 +1632,7 @@ const CATALOG = [
     "row": 40,
     "name": ".50 GS",
     "category": "Pistols",
-    "max": "36",
+    "max": "37",
     "special": [
       {
         "name": "Frosted",
@@ -1657,7 +1657,16 @@ const CATALOG = [
       }
     ],
     "slug": "50-gs",
-    "military": null,
+    "military": [
+      7,
+      10,
+      13,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
     "upcoming": false,
     "season": "Launch",
     "completion": {
@@ -1674,7 +1683,8 @@ const CATALOG = [
         "gate": "33 Plat"
       }
     },
-    "militaryIssue": "Published sources conflict on this weapon’s level thresholds; exact milestones are unverified."
+    "militarySource": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/50-gs/camos",
+    "militaryNote": "Military levels checked December 3, 2026 against GGRanked. Other trackers list conflicting thresholds, including levels above the official maximum of 37; these milestones remain community-reported."
   },
   {
     "row": 41,

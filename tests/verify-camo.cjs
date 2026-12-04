@@ -4,6 +4,7 @@ const old=[{id:'old-m4',name:'M4',category:'Assault Rifles',done:Array(18).fill(
 old[0].done[8]=true;old[1].done[11]=true;
 old.push({id:'saved-jak',name:'JAK 12',category:'Shotguns',done:Array(18).fill(false),counts:{10:17},notes:'Keep JAK notes',pin:true},{id:'saved-talon',name:'ZLR Talonhawk',category:'Melee',done:Array(18).fill(false),counts:{9:9},notes:'Keep axe notes',pin:false});
 old[2].done[8]=true;old[3].done[9]=true;
+old.push({id:'saved-gs',name:'.50 GS',category:'Pistols',done:Array(18).fill(false),counts:{8:11},notes:'Keep pistol notes',pin:true});old[4].done[0]=true;old[4].done[7]=true;
 const storage=new Map([['mw4-camo-operations-v1',JSON.stringify(old)]]),elements=new Map();
 const element=id=>{if(!elements.has(id))elements.set(id,{value:id==='#status'?'all':'',innerHTML:'',textContent:'',style:{},addEventListener(){},removeEventListener(){},reset(){},showModal(){},close(){}});return elements.get(id);};
 const ctx=vm.createContext({crypto,console,window:{},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},document:{querySelector:element,querySelectorAll:()=>[],addEventListener(){},createElement:()=>({click(){},style:{}})},setTimeout,clearTimeout,URL,Blob,confirm:()=>true});
@@ -18,6 +19,11 @@ assert.equal(vm.runInContext('CATALOG.filter(d=>d.upcoming).length',ctx),0);
 for(const [name,id,note] of [['JAK 12','saved-jak','Keep JAK notes'],['ZLR Talonhawk','saved-talon','Keep axe notes']]){const w=state.find(w=>w.name===name);assert.equal(w.id,id);assert.equal(w.notes,note);}
 assert.equal(state.find(w=>w.name==='JAK 12').done[8],true);assert.equal(state.find(w=>w.name==='JAK 12').counts[10],17);assert.equal(state.find(w=>w.name==='JAK 12').pin,true);
 assert.equal(state.find(w=>w.name==='ZLR Talonhawk').done[9],true);assert.equal(state.find(w=>w.name==='ZLR Talonhawk').counts[9],9);
+const gs=state.find(w=>w.name==='.50 GS');assert.equal(gs.id,'saved-gs');assert.equal(gs.done[0],true);assert.equal(gs.done[7],true);assert.equal(gs.counts[8],11);assert.equal(gs.notes,'Keep pistol notes');assert.equal(gs.pin,true);
+const gsData=JSON.parse(vm.runInContext('JSON.stringify(CATALOG.find(d=>d.name===".50 GS"))',ctx));
+assert.deepEqual(gsData.military,[7,10,13,16,20,24,28,32]);assert.equal(gsData.max,'37');assert.equal(gsData.militaryIssue,undefined);
+for(let i=0;i<8;i++)assert.equal(vm.runInContext('description(weapons.find(w=>w.name===".50 GS"),'+i+')',ctx),'Reach weapon level '+gsData.military[i]+'. Community-reported milestone.');
+const gsNotes=vm.runInContext('sourceNotes(weapons.find(w=>w.name===".50 GS"))',ctx);assert.match(gsNotes,/ggranked.com/);assert.match(gsNotes,/Other trackers list conflicting/);assert.doesNotMatch(gsNotes,/withheld/);
 const eventCamos=JSON.parse(vm.runInContext('JSON.stringify(CATALOG.filter(d=>d.officialSource))',ctx));
 assert.deepEqual(eventCamos.map(d=>d.special.map(s=>s.name)),[['Landfall','High Woods','Lowtac'],['Chemical Remix','Peat','Reef Wash']]);
 assert.match(eventCamos[0].special[2].objective,/50 player kills while sliding/);
