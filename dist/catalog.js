@@ -4,7 +4,7 @@ const CATALOG = [
     "row": 5,
     "name": "Han 86",
     "category": "Assault Rifles",
-    "max": "71",
+    "max": "72",
     "special": [
       {
         "name": "Smoke",
@@ -54,34 +54,38 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 6,
     "name": "M4",
     "category": "Assault Rifles",
-    "max": "71",
+    "max": "72",
     "special": [
       {
         "name": "Myriad",
         "level": 25,
         "objective": "Get 20 Point Blank Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Night Ops",
         "level": 50,
         "objective": "Get 20 Mounted Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Green",
         "level": 71,
         "objective": "Get 25 Kills from behind Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "m4",
@@ -110,34 +114,38 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 7,
     "name": "Hyeon Burst",
     "category": "Assault Rifles",
-    "max": "67",
+    "max": "68",
     "special": [
       {
         "name": "Ponderosa",
         "level": 22,
         "objective": "Get 2 Kills without Reloading 10 times against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Red Rain",
         "level": 45,
         "objective": "Get 20 Longshot Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Kitty Kaos",
         "level": 67,
         "objective": "Get 100 Player Kills while using a silencer",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "hyeon-burst",
@@ -166,34 +174,38 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 8,
     "name": "Kastov 762",
     "category": "Assault Rifles",
-    "max": "67",
+    "max": "68",
     "special": [
       {
         "name": "Samnim",
         "level": 22,
         "objective": "Get 3 Kills without dying 10 times",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Raster Aux",
         "level": 47,
         "objective": "Get 20 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Yellow",
         "level": 67,
         "objective": "Get 30 Hipfire Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "kastov-762",
@@ -222,34 +234,38 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 9,
     "name": "Patriot XMR",
     "category": "Assault Rifles",
-    "max": "71",
+    "max": "72",
     "special": [
       {
         "name": "Dune Sea",
         "level": 23,
         "objective": "Get 20 Hipfire Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Scorch",
         "level": 48,
         "objective": "Get 50 Player Kills using a Silencer",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Disperse",
         "level": 71,
         "objective": "Get 30 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "patriot-xmr",
@@ -278,34 +294,38 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 10,
     "name": "Oden",
     "category": "Assault Rifles",
-    "max": "64",
+    "max": "65",
     "special": [
       {
         "name": "Dark Moss",
         "level": 24,
         "objective": "Get 25 Player Kills with the Miri 40MM Grenade Launcher",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Shale",
         "level": 43,
         "objective": "Get 2 Kills without Reloading 10 times against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Hot Rod",
         "level": 64,
         "objective": "Get 100 Kills while ADS against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "oden",
@@ -334,34 +354,38 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 11,
     "name": "Axion",
     "category": "Assault Rifles",
-    "max": "68",
+    "max": "69",
     "special": [
       {
         "name": "Splinter Rock",
         "level": 22,
         "objective": "Get 20 Longshot Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Sunset Tropic",
         "level": 44,
         "objective": "Get 25 Player Kills with Miri 40mm Grenade Launcher",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Cyan",
         "level": 68,
         "objective": "Get 2 Kills without Reloading 25 times against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "axion",
@@ -390,34 +414,38 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 12,
     "name": "Cronen Squall",
     "category": "Assault Rifles",
-    "max": "66",
+    "max": "67",
     "special": [
       {
         "name": "Oni",
         "level": 23,
         "objective": "Get 20 Point Blank Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Urban Smoke",
         "level": 44,
         "objective": "Get 20 Mounted Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Optical Reverb",
         "level": 66,
         "objective": "Get 3 Kills without Dying 15 times against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "cronen-squall",
@@ -446,7 +474,8 @@ const CATALOG = [
         "objective": "Get 25 Double Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 13,
@@ -459,21 +488,24 @@ const CATALOG = [
         "level": 24,
         "objective": "Get 20 Hipfire Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Dark Ichor",
         "level": 49,
         "objective": "Get 50 Kills while ADS against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Chained",
         "level": 70,
         "objective": "Get 2 Kills without Reloading 25 times against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "cronen-osprey",
@@ -508,28 +540,31 @@ const CATALOG = [
     "row": 15,
     "name": "ISO Nightshade",
     "category": "SMGs",
-    "max": "63",
+    "max": "64",
     "special": [
       {
         "name": "Asphalt",
         "level": 21,
         "objective": "Get 50 Player Kills while Aiming Down Sights",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Black Topo",
         "level": 38,
         "objective": "Get 10 Double Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Brown",
         "level": 63,
         "objective": "Get 3 Player Kills without dying 15 times",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "iso-nightshade",
@@ -558,34 +593,38 @@ const CATALOG = [
         "objective": "Get 50 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 16,
     "name": "VEL 46",
     "category": "SMGs",
-    "max": "59",
+    "max": "60",
     "special": [
       {
         "name": "Jungle Shadow",
         "level": 19,
         "objective": "Get 50 Player Kills while Aiming Down Sight",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Ghast",
         "level": 39,
         "objective": "Get 20 Player Kills while Prone",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Gunmetal",
         "level": 59,
         "objective": "Get 20 Headshots against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "vel-46",
@@ -614,34 +653,38 @@ const CATALOG = [
         "objective": "Get 50 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 17,
     "name": "Wz.55 Striga",
     "category": "SMGs",
-    "max": "59",
+    "max": "60",
     "special": [
       {
         "name": "Stellation",
         "level": 19,
         "objective": "Get 50 Player Kills using a Silencer",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Rattlesnake",
         "level": 40,
         "objective": "Get 20 Player Kills while Jumping",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Dark Tan",
         "level": 59,
         "objective": "Get 40 Point Blank Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "wz-55-striga",
@@ -670,34 +713,38 @@ const CATALOG = [
         "objective": "Get 50 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 18,
     "name": "PPSh-41",
     "category": "SMGs",
-    "max": "61",
+    "max": "62",
     "special": [
       {
         "name": "Blackwell",
         "level": 19,
         "objective": "Get 10 Double Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Iron",
         "level": 40,
         "objective": "Get 20 Longshot Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Currents",
         "level": 61,
         "objective": "Get 100 Player Kills while Aiming Down Sights",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "ppsh-41",
@@ -726,34 +773,38 @@ const CATALOG = [
         "objective": "Get 50 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 19,
     "name": "X-58 Nyx",
     "category": "SMGs",
-    "max": "52",
+    "max": "53",
     "special": [
       {
         "name": "Sniper Veil",
         "level": 16,
         "objective": "Get 20 Player Kills while Moving",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Carbonated",
         "level": 34,
         "objective": "Get 20 Longshot Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Lime",
         "level": 52,
         "objective": "Get 40 Headshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "x-58-nyx",
@@ -782,7 +833,8 @@ const CATALOG = [
         "objective": "Get 50 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 20,
@@ -795,21 +847,24 @@ const CATALOG = [
         "level": 15,
         "objective": "Get 3 Player Kills without Dying 20 times",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Rind",
         "level": 28,
         "objective": "Get 50 Player Kills using a Silencer",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Black Grip",
         "level": 42,
         "objective": "Get 50 Player Kills while Moving",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "csg-35",
@@ -844,28 +899,31 @@ const CATALOG = [
     "row": 22,
     "name": "Rezi 12",
     "category": "Shotguns",
-    "max": "59",
+    "max": "60",
     "special": [
       {
         "name": "Struck Oil",
         "level": 21,
         "objective": "Get 20 Point Blank Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Brushstroke",
         "level": 41,
         "objective": "Get 10 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "White Pine",
         "level": 59,
         "objective": "Get 40 Player Kills while Jumping",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "rezi-12",
@@ -894,34 +952,38 @@ const CATALOG = [
         "objective": "Get 2 Player Kills without Reloading 25 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 23,
     "name": "Warlord",
     "category": "Shotguns",
-    "max": "59",
+    "max": "60",
     "special": [
       {
         "name": "Redshift",
         "level": 20,
         "objective": "Get 20 Player Kills while Moving",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Corrupted Clay",
         "level": 40,
         "objective": "Get 10 Double Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Magma Ire",
         "level": 59,
         "objective": "Get 50 Player Kills while Prone",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "warlord",
@@ -950,7 +1012,8 @@ const CATALOG = [
         "objective": "Get 2 Player Kills without Reloading 25 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 24,
@@ -963,21 +1026,24 @@ const CATALOG = [
         "level": null,
         "objective": "Get 20 player kills while jumping",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelIssue": "Unlock level not published in the checked sources."
       },
       {
         "name": "High Woods",
         "level": null,
         "objective": "Get 30 player kills while not moving",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelIssue": "Unlock level not published in the checked sources."
       },
       {
         "name": "Lowtac",
         "level": null,
         "objective": "Get 50 player kills while sliding",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelIssue": "Unlock level not published in the checked sources."
       }
     ],
     "slug": "jak-12",
@@ -1016,28 +1082,31 @@ const CATALOG = [
     "row": 26,
     "name": "FiNN LMG",
     "category": "LMGs",
-    "max": "58",
+    "max": "59",
     "special": [
       {
         "name": "Desert Tactics",
         "level": 17,
         "objective": "Get 20 Point Blank Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Green Tiger",
         "level": 37,
         "objective": "Get 2 Kills without Reloading 10 times against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Thunderhead",
         "level": 58,
         "objective": "Get 30 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       }
     ],
     "slug": "finn-lmg",
@@ -1066,34 +1135,38 @@ const CATALOG = [
         "objective": "Get 2 Player Kills without releasing the trigger 25 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 27,
     "name": "Type 73",
     "category": "LMGs",
-    "max": "64",
+    "max": "65",
     "special": [
       {
         "name": "Ash Pine",
         "level": 22,
         "objective": "Get 20 Mounted Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Outcrop",
         "level": 44,
         "objective": "Get 10 Double Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Foxtrail",
         "level": 64,
         "objective": "Get 40 Headshots against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "type-73",
@@ -1122,34 +1195,38 @@ const CATALOG = [
         "objective": "Get 2 Player Kills without releasing the trigger 25 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 28,
     "name": "APOC-338",
     "category": "LMGs",
-    "max": "55",
+    "max": "56",
     "special": [
       {
         "name": "Phantom Flux",
         "level": 14,
         "objective": "Get 20 Hipfire Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Mineral",
         "level": 35,
         "objective": "Get 20 Longshot Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Tiger Swipe",
         "level": 55,
         "objective": "Get 100 Player Kills while Prone",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "apoc-338",
@@ -1178,34 +1255,38 @@ const CATALOG = [
         "objective": "Get 2 Player Kills without releasing the trigger 25 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 30,
     "name": "MAR-9",
     "category": "Marksman Rifles",
-    "max": "72",
+    "max": "73",
     "special": [
       {
         "name": "Mangrove",
         "level": 25,
         "objective": "Get 20 Mounted Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Fungal Grid",
         "level": 48,
         "objective": "Get 25 Player Kills while Crouched",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "White",
         "level": 72,
         "objective": "Get 30 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "mar-9",
@@ -1234,34 +1315,38 @@ const CATALOG = [
         "objective": "Get 75 One Shot Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 31,
     "name": "Oris 8.6",
     "category": "Marksman Rifles",
-    "max": "69",
+    "max": "70",
     "special": [
       {
         "name": "Hibiscus",
         "level": 26,
         "objective": "Get 10 Quickscope Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Fire Topo",
         "level": 48,
         "objective": "Get 20 Double Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Deep Space",
         "level": 69,
         "objective": "Get 3 Kills without Dying against Players 15 times",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "oris-8-6",
@@ -1290,34 +1375,38 @@ const CATALOG = [
         "objective": "Get 75 One Shot Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 32,
     "name": "Mosin-Nagant",
     "category": "Marksman Rifles",
-    "max": "68",
+    "max": "69",
     "special": [
       {
         "name": "Ice Sheer",
         "level": 24,
         "objective": "Get 25 Headshots against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Fractal Snow",
         "level": 46,
         "objective": "Get 2 Player Kills without Reloading 10 times",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Sticker Shock",
         "level": 68,
         "objective": "Get 100 Player Kills while Focused",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "mosin-nagant",
@@ -1346,34 +1435,38 @@ const CATALOG = [
         "objective": "Get 75 One Shot Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 34,
     "name": "KG-7 Vulcan",
     "category": "Sniper Rifles",
-    "max": "74",
+    "max": "75",
     "special": [
       {
         "name": "Treeline",
         "level": 21,
         "objective": "Get 10 Hipfire Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Spidersilk",
         "level": 46,
         "objective": "Get 20 Headshot Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Tension",
         "level": 74,
         "objective": "Get 2 Player Kills without taking damage 20 times",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "kg-7-vulcan",
@@ -1402,34 +1495,38 @@ const CATALOG = [
         "objective": "Get 75 One Shot Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 35,
     "name": "Astaroth .57",
     "category": "Sniper Rifles",
-    "max": "53",
+    "max": "54",
     "special": [
       {
         "name": "Dry Brush",
         "level": 19,
         "objective": "Get 3 Player Kills without Dying 10 times",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Backcountry",
         "level": 36,
         "objective": "Get 20 Mounted Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Dread Plague",
         "level": 53,
         "objective": "Get 2 Player Kills within 5 Seconds 20 times",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "astaroth-57",
@@ -1458,34 +1555,38 @@ const CATALOG = [
         "objective": "Get 75 One Shot Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 36,
     "name": "Signal 50",
     "category": "Sniper Rifles",
-    "max": "73",
+    "max": "74",
     "special": [
       {
         "name": "Anaconda",
         "level": 27,
         "objective": "Get 2 Player Kills within 5 Seconds 10 times",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Ripplewave",
         "level": 51,
         "objective": "Get 20 Quickscope Kills against Players",
         "levelEstimated": true,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Sunburn",
         "level": 73,
         "objective": "Get 40 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "signal-50",
@@ -1514,34 +1615,38 @@ const CATALOG = [
         "objective": "Get 75 One Shot Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 38,
     "name": "Sang 9mm",
     "category": "Pistols",
-    "max": "37",
+    "max": "38",
     "special": [
       {
         "name": "Autumn",
         "level": 13,
         "objective": "Get 25 Player Kills while Aiming Down Sight",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Snakeskin",
         "level": 25,
         "objective": "Get 3 Player Kills without Dying 5 times",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Space Time",
         "level": 38,
         "objective": "Get 50 Player Kills while using Akimbo",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "sang-9mm",
@@ -1570,34 +1675,38 @@ const CATALOG = [
         "objective": "Get 40 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 39,
     "name": "Krait P68",
     "category": "Pistols",
-    "max": "37",
+    "max": "38",
     "special": [
       {
         "name": "Off Grid",
         "level": 12,
         "objective": "Get 15 Player Kills while Ledge Hanging",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Urban Flamingo",
         "level": 24,
         "objective": "Get 15 Point Blank Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Smokescreen",
         "level": 37,
         "objective": "Get 50 Player Kills while using a Silencer",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       }
     ],
     "slug": "krait-p68",
@@ -1626,7 +1735,8 @@ const CATALOG = [
         "objective": "Get 40 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 40,
@@ -1639,21 +1749,24 @@ const CATALOG = [
         "level": 12,
         "objective": "Get 20 Headshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Splatter Ops",
         "level": 24,
         "objective": "Get 7 Double Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Red Tiger",
         "level": 36,
         "objective": "Get 30 Point Blank Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       }
     ],
     "slug": "50-gs",
@@ -1684,34 +1797,38 @@ const CATALOG = [
       }
     },
     "militarySource": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/50-gs/camos",
-    "militaryNote": "Military levels checked December 3, 2026 against GGRanked. Other trackers list conflicting thresholds, including levels above the official maximum of 37; these milestones remain community-reported."
+    "militaryNote": "Military levels checked December 3, 2026 against GGRanked. Other trackers list conflicting thresholds, including levels above the official maximum of 37; these milestones remain community-reported.",
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 41,
     "name": "Mojave .357",
     "category": "Pistols",
-    "max": "43",
+    "max": "44",
     "special": [
       {
         "name": "Miami",
         "level": 15,
         "objective": "Get 15 One Shot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Wallpaper",
         "level": 29,
         "objective": "Get 2 Player Kills without Reloading 10 times",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Garland",
         "level": 43,
         "objective": "Get 30 Point Blank Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       }
     ],
     "slug": "mojave-357",
@@ -1740,7 +1857,8 @@ const CATALOG = [
         "objective": "Get 40 Hipfire Kills against Players",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 43,
@@ -1753,21 +1871,24 @@ const CATALOG = [
         "level": 16,
         "objective": "Get 10 Direct Shot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Sandwash",
         "level": 31,
         "objective": "Get 5 Double Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Digital Fall",
         "level": 46,
         "objective": "Destroy 30 Killstreaks or Enemy Vehicles",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "pila",
@@ -1796,7 +1917,8 @@ const CATALOG = [
         "objective": "Get 10 Player Kills in a match 7 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 44,
@@ -1809,21 +1931,24 @@ const CATALOG = [
         "level": 16,
         "objective": "Get 10 Player Kills while Prone",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Stone Bits",
         "level": 31,
         "objective": "Get 10 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Bubblegum Ops",
         "level": 46,
         "objective": "Destroy 30 Killstreaks or Vehicles",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "rpg-8",
@@ -1852,7 +1977,8 @@ const CATALOG = [
         "objective": "Get 10 Player Kills in a match 7 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 45,
@@ -1865,21 +1991,24 @@ const CATALOG = [
         "level": 16,
         "objective": "Get 5 Double Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Tectonic",
         "level": 31,
         "objective": "Get 10 Longshot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Blue Tiger",
         "level": 46,
         "objective": "Destroy 30 Killstreaks or Vehicles",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "jokr",
@@ -1908,7 +2037,8 @@ const CATALOG = [
         "objective": "Get 10 Player Kills in a match 7 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 46,
@@ -1921,21 +2051,24 @@ const CATALOG = [
         "level": 16,
         "objective": "Get 25 Direct Shot Kills against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Recursive",
         "level": 31,
         "objective": "Get 2 Kills without Reloading 5 times against Players",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       },
       {
         "name": "Urban Standard",
         "level": 46,
         "objective": "Get 40 Player Kills while moving",
         "levelEstimated": false,
-        "reportedUncertain": false
+        "reportedUncertain": false,
+        "levelCommunity": true
       }
     ],
     "slug": "pm-40-anvil",
@@ -1964,7 +2097,8 @@ const CATALOG = [
         "objective": "Get 10 Player Kills in a match 7 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 48,
@@ -1977,21 +2111,24 @@ const CATALOG = [
         "level": 16,
         "objective": "Get 25 Player Kills while Jumping",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Stockpile",
         "level": 31,
         "objective": "Get 25 Player Kills using the Heavy Melee Finisher",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       },
       {
         "name": "Deathbed",
         "level": 46,
         "objective": "Get 2 Kills in 5 seconds against Players 25 times",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": true,
+        "levelCommunity": true
       }
     ],
     "slug": "fss-carbon-edge-1095",
@@ -2020,7 +2157,8 @@ const CATALOG = [
         "objective": "Get 25 Player Kills from Behind",
         "gate": "33 Plat"
       }
-    }
+    },
+    "maxSource": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class"
   },
   {
     "row": 49,

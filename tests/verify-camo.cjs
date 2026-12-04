@@ -37,4 +37,19 @@ assert.match(vm.runInContext('description(weapons.find(w=>w.name==="JOKR"),10)',
 assert.match(vm.runInContext('description(weapons.find(w=>w.name==="M4"),8)',ctx),/20 Point Blank/);
 assert.equal(JSON.parse(storage.get('mw4-camo-operations-v1')).length,37);
 vm.runInContext('weapons=mergeCatalog(weapons)',ctx);assert.equal(vm.runInContext('weapons.length',ctx),37);
-console.log('Passed: 37 available weapons, 111 Special objectives, official event camo counts, saved event-weapon progress, legacy migration, and repeat-load stability.');
+const catalog=JSON.parse(vm.runInContext('JSON.stringify(CATALOG)',ctx));
+const missing=[];
+for(const d of catalog){
+ assert.ok(Number.isInteger(Number(d.max))&&Number(d.max)>0,d.name+' max');
+ assert.equal(d.military.length,8,d.name+' military count');
+ d.military.forEach((level,i)=>{assert.ok(Number.isInteger(level)&&level>0&&level<=Number(d.max),d.name+' military bounds');if(i)assert.ok(level>d.military[i-1],d.name+' military order');});
+ assert.equal(d.special.length,3,d.name+' special count');
+ for(const s of d.special){assert.ok(s.name&&s.objective&&!/\?\?\?|TBD|not published/i.test(s.objective),d.name+' objective');if(s.level===null){missing.push(d.name+': '+s.name);assert.ok(s.levelIssue);}else assert.ok(Number.isInteger(s.level)&&s.level>0&&s.level<=Number(d.max),d.name+' special bounds');}
+ for(const tier of ['Gold','Platinum','Harmonic Break'])assert.ok(d.completion[tier]?.objective&&d.completion[tier]?.gate,d.name+' '+tier);
+ for(let i=0;i<18;i++){const rendered=vm.runInContext('description(weapons.find(w=>w.name==='+JSON.stringify(d.name)+'),'+i+')',ctx);assert.ok(rendered&&!/undefined|NaN/.test(rendered),d.name+' rendered requirement '+i);}
+}
+assert.deepEqual(missing,['JAK 12: Landfall','JAK 12: High Woods','JAK 12: Lowtac']);
+assert.equal(catalog.filter(d=>d.maxSource).length,33);
+assert.equal(catalog.find(d=>d.name==='Han 86').max,'72');assert.equal(catalog.find(d=>d.name==='M4').max,'72');assert.equal(catalog.find(d=>d.name==='Sang 9mm').max,'38');
+assert.match(vm.runInContext('description(weapons.find(w=>w.name==="JAK 12"),8)',ctx),/Unlock level not published/);
+console.log('Passed: all 37 weapons audited, 296 Military milestones, 111 Special objectives, 108 sourced or estimated Special levels, 3 explicitly unpublished levels, completionist gates, rendered requirements, and saved-progress migration.');

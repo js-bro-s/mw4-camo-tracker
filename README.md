@@ -64,3 +64,7 @@ Sources are linked in each weapon's details:
 - [MetaRadar weapon camo references](https://metaradar.gg/modernwarfare4/camos)
 
 Independent fan project, not affiliated with Activision. Game names and trademarks belong to their respective owners.
+
+## Full catalog audit
+
+See [the December 3 completeness audit](docs/catalog-audit.md) for all 37 weapons. All Military milestones and challenge objectives are populated. Three JAK 12 Special unlock levels remain unpublished and are explicitly labeled in the tracker. Launch weapon caps were corrected against the official roster; community milestones were not shifted or presented as official.
