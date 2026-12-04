@@ -1,4 +1,4 @@
-// Compiled 2026-11-19. Sources and verification limits are displayed in the tracker.
+// Initial catalog: 2026-11-19. JAK 12 and ZLR Talonhawk Special criteria updated from official guides: 2026-12-03.
 const CATALOG = [
   {
     "row": 5,
@@ -956,33 +956,42 @@ const CATALOG = [
     "row": 24,
     "name": "JAK 12",
     "category": "Shotguns",
-    "max": "???",
+    "max": "60",
     "special": [
       {
-        "name": "Special 1",
+        "name": "Landfall",
         "level": null,
-        "objective": null,
+        "objective": "Get 20 player kills while jumping",
         "levelEstimated": false,
         "reportedUncertain": false
       },
       {
-        "name": "Special 2",
+        "name": "High Woods",
         "level": null,
-        "objective": null,
+        "objective": "Get 30 player kills while not moving",
         "levelEstimated": false,
         "reportedUncertain": false
       },
       {
-        "name": "Special 3",
+        "name": "Lowtac",
         "level": null,
-        "objective": null,
+        "objective": "Get 50 player kills while sliding",
         "levelEstimated": false,
         "reportedUncertain": false
       }
     ],
     "slug": "jak-12",
-    "military": null,
-    "upcoming": true,
+    "military": [
+      10,
+      17,
+      24,
+      31,
+      38,
+      44,
+      51,
+      57
+    ],
+    "upcoming": false,
     "season": "Season 1",
     "completion": {
       "Gold": {
@@ -997,7 +1006,11 @@ const CATALOG = [
         "objective": "Get 2 Player Kills without Reloading 25 times",
         "gate": "33 Plat"
       }
-    }
+    },
+    "militarySource": "https://ggranked.com/games/call-of-duty-modern-warfare-4/modes/dmz/meta/weapons/jak-12",
+    "officialSource": "https://www.callofduty.com/guides/modernwarfare4/weapons/shotgun/s1/jak-12",
+    "verifiedDate": "2026-12-03",
+    "sourceNote": "Official Special camo criteria take priority over older community counts: Lowtac requires 50 sliding kills. The official weapon guide does not list Special unlock levels."
   },
   {
     "row": 26,
@@ -2006,30 +2019,33 @@ const CATALOG = [
     "max": "46",
     "special": [
       {
-        "name": "Special 1",
+        "name": "Chemical Remix",
         "level": 16,
-        "objective": null,
+        "levelCommunity": true,
+        "objective": "Get 25 player kills while jumping",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": false
       },
       {
-        "name": "Special 2",
+        "name": "Peat",
         "level": 31,
-        "objective": null,
+        "levelCommunity": true,
+        "objective": "Get 30 player kills using the Heavy Melee Finisher",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": false
       },
       {
-        "name": "Special 3",
+        "name": "Reef Wash",
         "level": 46,
-        "objective": null,
+        "levelCommunity": true,
+        "objective": "Get 2 player kills within 5 seconds, 25 times",
         "levelEstimated": false,
-        "reportedUncertain": true
+        "reportedUncertain": false
       }
     ],
     "slug": "zlr-talonhawk",
     "military": null,
-    "upcoming": true,
+    "upcoming": false,
     "season": "Season 1",
     "completion": {
       "Gold": {
@@ -2044,6 +2060,10 @@ const CATALOG = [
         "objective": "Get 25 Player Kills from Behind",
         "gate": "33 Plat"
       }
-    }
+    },
+    "officialSource": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+    "verifiedDate": "2026-12-03",
+    "militaryIssue": "Military camos unlock by leveling this weapon. Exact individual milestones are not confirmed in the official guide.",
+    "sourceNote": "Official Special camo criteria take priority over older community counts: Peat requires 30 heavy melee finisher kills. Special unlock levels below are community-reported; the official weapon guide does not list them."
   }
 ];

@@ -49,11 +49,15 @@ Progress is stored in the browser's local storage, separately for each site addr
 
 ## Challenge data and limitations
 
-The catalog was compiled on November 19, 2026: 35 available weapons and two announced event weapons. It is a dated snapshot, not an automatically updated database. Some community-reported levels and requirements are estimated. Unpublished event-weapon Special challenges and conflicting .50 GS military milestones are labeled rather than guessed.
+The initial catalog was compiled on November 19, 2026. On December 3, 2026, the JAK 12 and ZLR Talonhawk Special challenges were filled in from Activision's weapon guides, bringing the catalog to 37 available weapons and 111 Special objectives. Official requirements take priority over older community counts: Lowtac requires 50 sliding kills, and Peat requires 30 heavy melee finisher kills.
+
+This is a dated snapshot, not an automatically updated database. Some community-reported levels and requirements remain estimated. Exact Talonhawk military milestones and JAK 12 Special unlock levels are not provided by the official guides; the tracker does not invent them. Conflicting .50 GS military milestones are still labeled.
 
 Sources are linked in each weapon's details:
 
 - [Official progression guide](https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige)
+- [Official JAK 12 Special camo requirements](https://www.callofduty.com/guides/modernwarfare4/weapons/shotgun/s1/jak-12)
+- [Official ZLR Talonhawk Special camo requirements](https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk)
 - [Axolwaffles' community tracker](https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit#gid=1816331770)
 - [MetaRadar weapon camo references](https://metaradar.gg/modernwarfare4/camos)
 
