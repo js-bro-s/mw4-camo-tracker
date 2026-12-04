@@ -2,7 +2,9 @@
 
 A browser-based multiplayer camo tracker with saved progress, weapon search, class filters, pinned weapons, and JSON backup import/export.
 
-Live tracker: https://mw4-camo-ops-jonni.js-bro-5242.chatgpt.site
+GitHub Pages: https://js-bro-s.github.io/mw4-camo-tracker/
+
+Original hosted tracker: https://mw4-camo-ops-jonni.js-bro-5242.chatgpt.site
 
 ## Run locally
 
@@ -12,13 +14,25 @@ Install Node.js 18 or newer, then run:
 npm start
 ```
 
-Open http://127.0.0.1:4173. No dependencies or build step are required.
+Open http://127.0.0.1:4173. No dependencies need installing.
 
 ```sh
 npm test
 ```
 
 The test checks the weapon catalog, published Special objectives, legacy progress migration, knife renaming, and repeat-load stability.
+
+## Build and publish
+
+```sh
+npm run build
+```
+
+The build validates the JavaScript and local asset references, then creates the deployable static website in `site/`. The output is ignored by Git; source files remain in `dist/`.
+
+Every push to `main` runs the tests, builds the website, and publishes the `site/` artifact through GitHub Actions. You can also run **Build and publish GitHub Pages** manually from the Actions tab. Repository Settings → Pages must use **GitHub Actions** as its source.
+
+The published website is public. Personal progress remains in each visitor's browser; this workflow never uploads saved progress.
 
 ## Files
 

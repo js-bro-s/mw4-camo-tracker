@@ -5,6 +5,7 @@
   "description": "Browser-based MW4 multiplayer camo tracker",
   "scripts": {
     "start": "node scripts/serve.cjs",
+    "build": "node scripts/build.cjs",
     "test": "node tests/verify-camo.cjs"
   },
   "engines": { "node": ">=18" }
