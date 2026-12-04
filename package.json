@@ -1,0 +1,11 @@
+{
+  "name": "mw4-camo-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-based MW4 multiplayer camo tracker",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "test": "node tests/verify-camo.cjs"
+  },
+  "engines": { "node": ">=18" }
+}
